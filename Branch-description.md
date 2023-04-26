@@ -1,6 +1,12 @@
 **Here are description of the various branches of the Android build for R-Car GEN3 platform & Xen environment:**
 
 
+**Branches used in prod-cockpit-rcar (https://github.com/xen-troops/meta-xt-prod-cockpit-rcar) product:**
+
+    android-11-prod-cockpit-rcar-master
+    android-12-prod-cockpit-rcar-master
+    android-12-prod-cockpit-rcar-master-evs - separate branch for exterior view implementation
+    android-13-prod-cockpit-rcar-master    
 
 **Branches used in prod-devel (https://github.com/xen-troops/meta-xt-prod-devel) product:**
 
@@ -34,8 +40,6 @@
 
 
 **Branches outdated, or for some closed products:**
-
-    android-11-prod-cockpit-rcar-master 
 
     android-r-beta-3-master
 
