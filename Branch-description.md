@@ -1,6 +1,5 @@
 **Here are description of the various branches of the Android build for R-Car GEN3 platform & Xen environment:**
 
-REL-v5.0 - part of the stable product https://github.com/xen-troops/meta-xt-prod-devel/tree/REL-v5.0
 
 
 **Branches used in prod-devel (https://github.com/xen-troops/meta-xt-prod-devel) product:**
@@ -21,6 +20,7 @@ REL-v5.0 - part of the stable product https://github.com/xen-troops/meta-xt-prod
 
     android-10.0.0_r3-master-unsafe - last release for H3 2.0 android-11-master
 
+    REL-v5.0 - part of the stable product https://github.com/xen-troops/meta-xt-prod-devel/tree/REL-v5.0
 
 
 **Branches used in prod-devel-rcar (https://github.com/xen-troops/meta-xt-prod-cockpit-rcar) product:**
